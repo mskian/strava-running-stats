@@ -1,18 +1,34 @@
 {
-  "timestamp": "2026-12-02T22:52:50.874786+05:30",
-  "total_steps": "27.3K",
-  "total_distance": "20.96 km",
+  "timestamp": "2026-12-02T22:54:24.959223+05:30",
+  "total_steps": "44.3K",
+  "total_distance": "33.31 km",
   "latest_steps": "5.9K",
   "latest_distance": "4.36 km",
   "latest_start": "2026-12-02T00:00:00+05:30",
-  "latest_end": "2026-12-02T22:52:50.343569+05:30",
+  "latest_end": "2026-12-02T22:54:24.67297+05:30",
   "resting_heart_rate": "65 bpm",
-  "vo2_max": null,
+  "vo2_max": "42.7 ml/kg/min",
   "average_rhr": "67 bpm",
-  "average_vo2_max": null,
-  "rhr_days": 4,
-  "vo2_days": 0,
+  "average_vo2_max": "42.7 ml/kg/min",
+  "rhr_days": 7,
+  "vo2_days": 1,
   "steps_7d": [
+    {
+      "date": "25 Nov",
+      "steps": 92
+    },
+    {
+      "date": "26 Nov",
+      "steps": 4978
+    },
+    {
+      "date": "27 Nov",
+      "steps": 6266
+    },
+    {
+      "date": "28 Nov",
+      "steps": 5748
+    },
     {
       "date": "29 Nov",
       "steps": 10382
@@ -20,10 +36,6 @@
     {
       "date": "30 Nov",
       "steps": 5128
-    },
-    {
-      "date": "30 Nov",
-      "steps": 102
     },
     {
       "date": "01 Dec",
@@ -36,16 +48,28 @@
   ],
   "distance_7d": [
     {
+      "date": "25 Nov",
+      "km": 0.07
+    },
+    {
+      "date": "26 Nov",
+      "km": 3.63
+    },
+    {
+      "date": "27 Nov",
+      "km": 4.53
+    },
+    {
+      "date": "28 Nov",
+      "km": 4.2
+    },
+    {
       "date": "29 Nov",
       "km": 8.5
     },
     {
       "date": "30 Nov",
       "km": 3.79
-    },
-    {
-      "date": "30 Nov",
-      "km": 0.08
     },
     {
       "date": "01 Dec",
@@ -57,6 +81,18 @@
     }
   ],
   "rhr_7d": [
+    {
+      "date": "26 Nov",
+      "bpm": 68
+    },
+    {
+      "date": "27 Nov",
+      "bpm": 68
+    },
+    {
+      "date": "28 Nov",
+      "bpm": 67
+    },
     {
       "date": "29 Nov",
       "bpm": 67
@@ -74,5 +110,10 @@
       "bpm": 65
     }
   ],
-  "vo2_7d": []
+  "vo2_7d": [
+    {
+      "date": "29 Nov",
+      "vo2": 42.7
+    }
+  ]
 }
