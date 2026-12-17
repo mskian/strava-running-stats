@@ -1,25 +1,21 @@
 {
-  "timestamp": "2026-12-16T22:31:34.887524+05:30",
-  "total_steps": "61.4K",
-  "total_distance": "51.24 km",
-  "latest_steps": "10.1K",
-  "latest_distance": "9.01 km",
-  "latest_start": "2026-12-16T00:00:00+05:30",
-  "latest_end": "2026-12-16T22:31:34.588703+05:30",
-  "resting_heart_rate": "66 bpm",
+  "timestamp": "2026-12-17T22:34:53.137624+05:30",
+  "total_steps": "59.5K",
+  "total_distance": "49.86 km",
+  "latest_steps": "3.9K",
+  "latest_distance": "2.9 km",
+  "latest_start": "2026-12-17T00:00:00+05:30",
+  "latest_end": "2026-12-17T22:34:52.827841+05:30",
+  "resting_heart_rate": "67 bpm",
   "vo2_max": "42.9 ml/kg/min",
-  "average_rhr": "65 bpm",
+  "average_rhr": "66 bpm",
   "average_vo2_max": "43.0 ml/kg/min",
   "rhr_days": 7,
   "vo2_days": 2,
   "steps_7d": [
     {
-      "date": "09 Dec",
-      "steps": 66
-    },
-    {
       "date": "10 Dec",
-      "steps": 6421
+      "steps": 609
     },
     {
       "date": "11 Dec",
@@ -43,17 +39,17 @@
     },
     {
       "date": "16 Dec",
-      "steps": 10100
+      "steps": 10148
+    },
+    {
+      "date": "17 Dec",
+      "steps": 3947
     }
   ],
   "distance_7d": [
     {
-      "date": "09 Dec",
-      "km": 0.05
-    },
-    {
       "date": "10 Dec",
-      "km": 4.71
+      "km": 0.45
     },
     {
       "date": "11 Dec",
@@ -77,14 +73,14 @@
     },
     {
       "date": "16 Dec",
-      "km": 9.01
+      "km": 9.04
+    },
+    {
+      "date": "17 Dec",
+      "km": 2.9
     }
   ],
   "rhr_7d": [
-    {
-      "date": "10 Dec",
-      "bpm": 64
-    },
     {
       "date": "11 Dec",
       "bpm": 64
@@ -108,6 +104,10 @@
     {
       "date": "16 Dec",
       "bpm": 66
+    },
+    {
+      "date": "17 Dec",
+      "bpm": 67
     }
   ],
   "vo2_7d": [
