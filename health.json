@@ -1,25 +1,21 @@
 {
-  "timestamp": "2026-12-25T08:06:26.96623+05:30",
-  "total_steps": "59.7K",
-  "total_distance": "49.13 km",
-  "latest_steps": "1.1K",
-  "latest_distance": "828.0999999999999 m",
-  "latest_start": "2026-12-25T00:00:00+05:30",
-  "latest_end": "2026-12-25T08:06:26.598524+05:30",
+  "timestamp": "2026-12-26T08:32:27.984093+05:30",
+  "total_steps": "57.9K",
+  "total_distance": "48.86 km",
+  "latest_steps": "7K",
+  "latest_distance": "7.16 km",
+  "latest_start": "2026-12-26T00:00:00+05:30",
+  "latest_end": "2026-12-26T08:32:27.566266+05:30",
   "resting_heart_rate": "66 bpm",
-  "vo2_max": "41.8 ml/kg/min",
+  "vo2_max": "41.3 ml/kg/min",
   "average_rhr": "66 bpm",
-  "average_vo2_max": "42.1 ml/kg/min",
+  "average_vo2_max": "41.7 ml/kg/min",
   "rhr_days": 7,
-  "vo2_days": 3,
+  "vo2_days": 4,
   "steps_7d": [
     {
-      "date": "18 Dec",
-      "steps": 3376
-    },
-    {
       "date": "19 Dec",
-      "steps": 10277
+      "steps": 2273
     },
     {
       "date": "20 Dec",
@@ -43,17 +39,17 @@
     },
     {
       "date": "25 Dec",
-      "steps": 1118
+      "steps": 3750
+    },
+    {
+      "date": "26 Dec",
+      "steps": 7022
     }
   ],
   "distance_7d": [
     {
-      "date": "18 Dec",
-      "km": 2.49
-    },
-    {
       "date": "19 Dec",
-      "km": 8.56
+      "km": 1.68
     },
     {
       "date": "20 Dec",
@@ -77,14 +73,14 @@
     },
     {
       "date": "25 Dec",
-      "km": 0.83
+      "km": 2.77
+    },
+    {
+      "date": "26 Dec",
+      "km": 7.16
     }
   ],
   "rhr_7d": [
-    {
-      "date": "19 Dec",
-      "bpm": 67
-    },
     {
       "date": "20 Dec",
       "bpm": 67
@@ -108,13 +104,13 @@
     {
       "date": "25 Dec",
       "bpm": 66
+    },
+    {
+      "date": "26 Dec",
+      "bpm": 66
     }
   ],
   "vo2_7d": [
-    {
-      "date": "19 Dec",
-      "vo2": 42.4
-    },
     {
       "date": "22 Dec",
       "vo2": 42.1
@@ -122,6 +118,14 @@
     {
       "date": "23 Dec",
       "vo2": 41.8
+    },
+    {
+      "date": "24 Dec",
+      "vo2": 41.6
+    },
+    {
+      "date": "26 Dec",
+      "vo2": 41.3
     }
   ]
 }
