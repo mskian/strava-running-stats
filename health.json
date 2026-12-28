@@ -1,26 +1,18 @@
 {
-  "timestamp": "2026-12-27T11:59:03.894232+05:30",
-  "total_steps": "59.5K",
-  "total_distance": "50.94 km",
-  "latest_steps": "8.1K",
-  "latest_distance": "7.09 km",
-  "latest_start": "2026-12-27T00:00:00+05:30",
-  "latest_end": "2026-12-27T11:59:02.811449+05:30",
-  "resting_heart_rate": "67 bpm",
-  "vo2_max": "41.2 ml/kg/min",
-  "average_rhr": "66 bpm",
-  "average_vo2_max": "41.6 ml/kg/min",
-  "rhr_days": 7,
-  "vo2_days": 5,
+  "timestamp": "2026-12-28T23:39:37.028689+05:30",
+  "total_steps": "58.1K",
+  "total_distance": "49.87 km",
+  "latest_steps": "4K",
+  "latest_distance": "2.98 km",
+  "latest_start": "2026-12-28T00:00:00+05:30",
+  "latest_end": "2026-12-28T23:39:35.751784+05:30",
+  "resting_heart_rate": null,
+  "vo2_max": null,
+  "average_rhr": null,
+  "average_vo2_max": null,
+  "rhr_days": 0,
+  "vo2_days": 0,
   "steps_7d": [
-    {
-      "date": "20 Dec",
-      "steps": 2343
-    },
-    {
-      "date": "21 Dec",
-      "steps": 4415
-    },
     {
       "date": "22 Dec",
       "steps": 10271
@@ -43,18 +35,14 @@
     },
     {
       "date": "27 Dec",
-      "steps": 8090
+      "steps": 9335
+    },
+    {
+      "date": "28 Dec",
+      "steps": 4047
     }
   ],
   "distance_7d": [
-    {
-      "date": "20 Dec",
-      "km": 1.73
-    },
-    {
-      "date": "21 Dec",
-      "km": 3.24
-    },
     {
       "date": "22 Dec",
       "km": 8.5
@@ -77,59 +65,13 @@
     },
     {
       "date": "27 Dec",
-      "km": 7.09
+      "km": 8.01
+    },
+    {
+      "date": "28 Dec",
+      "km": 2.98
     }
   ],
-  "rhr_7d": [
-    {
-      "date": "21 Dec",
-      "bpm": 66
-    },
-    {
-      "date": "22 Dec",
-      "bpm": 66
-    },
-    {
-      "date": "23 Dec",
-      "bpm": 65
-    },
-    {
-      "date": "24 Dec",
-      "bpm": 67
-    },
-    {
-      "date": "25 Dec",
-      "bpm": 66
-    },
-    {
-      "date": "26 Dec",
-      "bpm": 66
-    },
-    {
-      "date": "27 Dec",
-      "bpm": 67
-    }
-  ],
-  "vo2_7d": [
-    {
-      "date": "22 Dec",
-      "vo2": 42.1
-    },
-    {
-      "date": "23 Dec",
-      "vo2": 41.8
-    },
-    {
-      "date": "24 Dec",
-      "vo2": 41.6
-    },
-    {
-      "date": "26 Dec",
-      "vo2": 41.3
-    },
-    {
-      "date": "27 Dec",
-      "vo2": 41.2
-    }
-  ]
+  "rhr_7d": [],
+  "vo2_7d": []
 }
